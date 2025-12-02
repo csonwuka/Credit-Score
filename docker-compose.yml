@@ -1,0 +1,29 @@
+# version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: credit_score_postgres16
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "5433:5432"
+    volumes:
+      - credit_score_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-credit_score}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # optional lightweight DB admin (useful in dev)
+  adminer:
+    image: adminer
+    container_name: credit_score_adminer
+    restart: unless-stopped
+    ports:
+      - "8082:8080"
+
+volumes:
+  credit_score_pgdata:

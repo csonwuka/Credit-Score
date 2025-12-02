@@ -1,0 +1,23 @@
+# Core AI/API tools
+openai>=2.6.1
+httpx>=0.25.1
+langchain>=1.0.2
+langchain-classic>=1.0.0
+langchain-community>=0.4.1
+langchain-core>=1.0.1
+langchain-openai>=1.0.1
+# API framework
+fastapi>=0.120.1
+uvicorn>=0.38.0
+# Database & ORM
+sqlalchemy>=2.0.25
+asyncpg>=0.30.0
+psycopg2-binary>=2.9.9  # postgres connector
+# Data validation & schemas
+pydantic>=2.12.3
+pydantic-settings>=2.2.1
+# Utilities
+loguru>=0.7.2
+faker>=38.2.0
+jinja2>=3.1.6
+reportlab>=4.4.5

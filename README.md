@@ -1,0 +1,1 @@
+An AI Engine that generates instant credit scores for people with or without a bank credit history.

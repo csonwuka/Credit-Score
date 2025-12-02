@@ -1,0 +1,30 @@
+{% set user_data = input_data %}
+
+Using the financial behavior metrics below, calculate the credit risk score and return the result in the required JSON format.
+
+USER DATA:
+{
+  "momo_balance": {{ user_data["momo_balance"] }},
+  "momo_avg_monthly_inflow": {{ user_data["momo_avg_monthly_inflow"] }},
+  "momo_avg_monthly_outflow": {{ user_data["momo_avg_monthly_outflow"] }},
+  "momo_avg_monthly_transaction_count": {{ user_data["momo_avg_monthly_transaction_count"] }},
+  "momo_savings_ratio": {{ user_data["momo_savings_ratio"] }},
+
+  "total_electricity_payments_last_6mo": {{ user_data["total_electricity_payments_last_6mo"] }},
+  "total_waste_bill_payments_last_6mo": {{ user_data["total_waste_bill_payments_last_6mo"] }},
+
+  "avg_monthly_airtime_top_up": {{ user_data["avg_monthly_airtime_top_up"] }},
+  "avg_monthly_mobile_data_usage_gb": {{ user_data["avg_monthly_mobile_data_usage_gb"] }},
+
+  "current_sim_use_duration_mt": {{ user_data["current_sim_use_duration_mt"] }},
+  "sim_swap_freq": {{ user_data["sim_swap_freq"] }},
+  "sim_network_trust_score": {{ user_data["sim_network_trust_score"] }},
+
+  "transfer_to_loan_app": {{ user_data["transfer_to_loan_app"] }},
+  "employment_status": {{ user_data["employment_status"] }},
+  "app_usage_category": {{ user_data["app_usage_category"] }}
+}
+
+Follow scoring rules strictly.
+Compute the score numerically and do not guess missing values.
+Return ONLY properly formatted JSON.
