@@ -1,0 +1,94 @@
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+*.dist-info/
+
+# ----------------------
+# Virtual Environments
+# ----------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ----------------------
+# UV-specific
+# ----------------------
+uv.lock
+
+# ----------------------
+# Logs
+# ----------------------
+*.log
+logs/
+*.out
+
+# ----------------------
+# IDEs
+# ----------------------
+.vscode/
+.idea/
+*.iml
+
+# ----------------------
+# OS files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# Environment / Secrets
+# ----------------------
+.env
+.env.deploy
+.env.local
+.env.*.local
+config/secrets.py
+
+# ----------------------
+# Docker
+# ----------------------
+docker-compose.override.yml
+docker/.env
+docker/tmp/
+*.pid
+*.sqlite
+*.bak
+
+# ----------------------
+# Postgres / Mock Data
+# ----------------------
+docker/init_sql/*.sql
+data/mock_data/
+*.dump
+
+# ----------------------
+# Testing / Coverage
+# ----------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ----------------------
+# Build / Distribution
+# ----------------------
+build/
+dist/
+
+# ----------------------
+# ETL Temporary / Cache Files
+# ----------------------
+etl/tmp/
+/etl/cache/
+
+# ____________
+# PDF downloads
+# __________
+pdf_reports
